@@ -1,0 +1,12 @@
+name: us_police_killing_stats_webpage
+title: us_police_killing_stats_webpage
+username: shakhbazov-ashraf
+account: shakhbazov-ashraf
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 13603586
+bundleId: 9525721
+url: https://shakhbazov-ashraf.shinyapps.io/us_police_killing_stats_webpage/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
